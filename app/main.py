@@ -1,5 +1,9 @@
 from fastapi import FastAPI
 from app.routes import auth_routes, blog_routes
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
 
 app = FastAPI()
 
